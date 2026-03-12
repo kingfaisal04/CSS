@@ -1,0 +1,35 @@
+body{
+    background-image: url(/CSS/vintage\ car.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.first{
+    font-style: italic;
+    color: white;
+}
+#lara{
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    text-align: left;
+}
+
+h2, h3{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    text-align: left;
+}
+#para{
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+    text-align: left;
+}
+h1{
+    color: white;
+    font-size: 50px;
+    text-align: center;
+}
+.second{
+   border: 5px solid rgb(184, 6, 6);
+   border-radius: 50px;
+}

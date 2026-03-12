@@ -1,0 +1,40 @@
+body {
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("/mountain.jpg") no-repeat;
+background-size: cover;
+background-position: center;
+}
+
+h3 {
+background-color: rgba(94, 234, 212, 0.2); /* 0.5 = 50% transparent */
+display: inline-block;border-radius: 10px;
+padding: 10px;
+color: rgba(94, 234, 212, 0.5)
+}
+
+h1 {
+color: white;
+font-size: 5em;
+}
+
+p {
+color: white;
+font-size: 1.2em;
+}
+
+#btn1{
+   border: none;
+   background-color: rgba(94, 234, 212, 0.6);
+   font-weight: bold;
+   padding: 10px 20px;
+   border-radius: 5px;
+}
+
+#btn2{
+   border: none;
+   background-color: #FFFFFF;
+   font-weight: bold;
+   padding: 10px 20px;
+   border-radius: 5px;
+   color: #5eead4;
+   margin-left: 10px;
+}
